@@ -1,7 +1,7 @@
 Dyeon Youtube Ranking API Server
 
 # Base URL
-[https://new-yr.dt.r.appspot.com](https://new-yr.dt.r.appspot.com)
+[https://projectr-268706.appspot.com](https://projectr-268706.appspot.com)
 
 # User
 [관리자 계정 회원가입](https://github.com/Dyeon-Development/YOUTUBE_RANKING_API/wiki/회원가입)
